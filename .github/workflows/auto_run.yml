@@ -2,9 +2,9 @@ name: Auto Crawl YCBG TBYT & PACS
 
 on:
   schedule:
-    # Chạy tự động lúc 06:00 sáng và 20:30 tối hàng ngày (giờ Việt Nam UTC+7)
-    - cron: '0 23 * * *'
-    - cron: '30 13 * * *'
+    # Chạy tự động lúc 10:00 sáng và 20:00 tối hàng ngày (giờ Việt Nam UTC+7)
+    - cron: '0 3 * * *'
+    - cron: '0 13 * * *'
   workflow_dispatch:
 
 permissions:
